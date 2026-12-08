@@ -92,5 +92,5 @@ def ask_game_engine(user_message: str | None = None) -> Dict[str, Any]:
         st.session_state.game_history.append(
             {"role": "user", "content": user_message}
         )
-    st.session_state.game_history.append(
-        {"role": "assistant", "content": json.dumps(result)}
+    st.session_state.game_history.append({"role": "assistant", "content": json.dumps(result)})
+    return result
